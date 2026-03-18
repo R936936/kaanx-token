@@ -1,0 +1,23 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployedAt": "2026-03-18",
+  "property": {
+    "name": "Tulum Cenote Land",
+    "area": "3-07-91.840 hectares",
+    "certificate": "Parcelario #8228",
+    "feature": "Private Cenote + Sian Ka'an UNESCO Reserve",
+    "valuationUSD": 12000000
+  },
+  "contracts": {
+    "MockUSDC": "0xBA755DC3c77307f1Af3C18ABD87a88c44714Cc8F",
+    "KaanXToken": "0x06beda3C375c891F4cae2155B8c1CCfAe5EbBf8C",
+    "KaanXSale": "0x3d86d32EDF64De9219364B687661d93075f36B68"
+  },
+  "tokenomics": {
+    "totalSupply": 12000000,
+    "priceUSDC": 1,
+    "tokensForSale": 3600000,
+    "raiseTargetUSD": 3600000
+  }
+}
